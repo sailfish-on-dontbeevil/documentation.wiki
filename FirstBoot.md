@@ -1,0 +1,1 @@
+# First boot guide for Sailfish on the Pinephone
