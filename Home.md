@@ -1,4 +1,4 @@
-# Welcome to the Sailfish On Pinephone Documentation wiki!
+# Welcome to the Sailfish On Pinephone Documentation wiki
 
 This wiki will document all aspects of Sailfishos on the Pine64 suite of phones and tablets.
 Currently supported is:
