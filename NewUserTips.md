@@ -1,0 +1,35 @@
+# Tips for New Users
+
+As a new user to Sailfish, here are some useful tips to get you started with software app stores and repositories.
+
+## Chum Software Repository
+
+The chum repository is best described as "f-droid for Sailfish" and is a curated store of useful applications.  See https://forum.sailfishos.org/t/announcing-sailfishos-chum/7381 for more info.
+
+For the best experience it is recommended to do the following:
+
+ * Enable untrusted software from the Settings application
+ * Use the webbrowser to visit:
+   https://chumrpm.netlify.app/
+ * Select the version of Sailfish, and aarch64 as the architecture
+ * Download sailfishos-chum-gui and save in the Downloads folder
+ * Install the package
+
+The Chum GUI application can now be opened from the application launcher.  Another useful software store, Storeman can be installed directly from Chum.
+
+## Waydroid
+
+Waydroid is an android container that can run on Sailfish using LXC containers. For information on waydroid see https://github.com/waydroid/waydroid
+
+Waydroid on Sailfish is assisted with some custom packaging which automates the setup/configuration , adds required services, and wraps the application in a custom launcher to give the best experience.  For information in these see https://github.com/sailfishos-open/waydroid and https://github.com/sailfishos-open/waydroid-runner
+
+ * From chum-gui install waydroid and waydroid-runner
+ * Open a terminal and enter root mode with devel-su
+ * Enter the command
+ * waydroid init
+   to download the android filesystems
+ * Reboot
+ * From the applciation launcher, click the Waydroid icon and you should be prompted with an android window.
+   Note, due to limitations of the SailfishOS wayland compositor, waydroid can only work in single-window mode (currently)
+
+For waydroid specific issues, please see the waydroid developers. For waydroid packaging or runner issues, please raise issues on the sailfishos-open project.
