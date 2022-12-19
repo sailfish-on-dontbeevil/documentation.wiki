@@ -8,3 +8,5 @@ Currently supported is:
  * Pinetab (original)
 
 For installation instructions see [[Installation]]
+
+For First Boot guidance see [[FirstBoot]]
