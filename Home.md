@@ -14,3 +14,7 @@ For First Boot guidance see [[FirstBoot]]
 For Known Issues see [[KnownIssues]]
 
 For tips and tricks see [[NewUserTips]]
+
+Forum Discussion https://forum.sailfishos.org/t/the-pinephone-thread/13845
+
+Telegram Group https://t.me/+E0A4d4tjx703MGFk
