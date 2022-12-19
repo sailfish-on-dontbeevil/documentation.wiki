@@ -13,4 +13,4 @@ For First Boot guidance see [[FirstBoot]]
 
 For Known Issues see [[KnownIssues]]
 
-For tips and tricks see [NewUserTips]]
+For tips and tricks see [[NewUserTips]]
