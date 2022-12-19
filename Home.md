@@ -10,3 +10,5 @@ Currently supported is:
 For installation instructions see [[Installation]]
 
 For First Boot guidance see [[FirstBoot]]
+
+For Known Issues see [[KnownIssues]]
