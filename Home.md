@@ -7,7 +7,7 @@ Currently supported is:
  * Pinephone Pro
  * Pinetab (original)
 
-For installation instructions see [[Installation]]
+For installation and upgrade instructions see [[Installation]]
 
 For First Boot guidance see [[FirstBoot]]
 
