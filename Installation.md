@@ -1,5 +1,7 @@
 # Installation
 
+## Flashing a fresh image
+
 Currently supported installation modes are:
  * Pinephone / Pinetab : EMMC or SD Cards
  * Pinephone Pro       : SD Card
@@ -23,3 +25,27 @@ Running the script will first check that all required programs are available, an
  6. Some questions are asked about the installation, answer these questions with y/n
 
 After installation you should be able to reboot the device and boot into the operating system.  For the first-boot guide see [[FirstBoot]].
+
+## Upgrading over-the-air
+
+Sailfish uses the RPM utility zypper to handle package management, so regular zypper tools can be used to upgrade packages.  Ontop of zypper sits ssu, which adds a layer if indirection to the zypper repositories, and lets you specify a Sailfish release.  Upgrading to a new release involves setting the release number with ssu, and upgrading packages involves zypper.
+
+To upgrade a new sailfish release:
+ 1. Enter root with
+    devel-su
+ 2. Set the release number with:
+    ssu re <release>
+    eg 4.4.0.72
+ 3. Update the repository URLs
+    ssu ur
+ 4. Refresh the packages:
+    zypper ref
+ 5. Upgrade:
+    zypper dup
+
+There is also a utility on Storeman called sfos-upgrade which can automate this task
+
+To upgrade any pacakges without changing release version:
+ 1. devel-su
+ 2. zypper ref
+ 3. zypper up (or dup)
