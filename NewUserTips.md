@@ -26,17 +26,17 @@ Waydroid on Sailfish is assisted with some custom packaging which automates the 
  * From chum-gui install waydroid-runner and waydroid-gbinder-config-mainline
  * Open a terminal and enter root mode with devel-su
  * Enter the command
-   waydroid init
-   to download the android filesystems
-   Note, I had to do this on mobile data as the wifi download seemed to keep getting stuck
+    waydroid init
+    to download the android filesystems
+    Note, I had to do this on mobile data as the wifi download seemed to keep getting stuck
  * Stop and disable dnsmasq.service
-   systemctl stop dnsmasq
-   systemctl disable dnsmasq
+    systemctl stop dnsmasq
+    systemctl disable dnsmasq
  * Edit the gbinder config
-   vi /etc/gbinder.d/anbox-mainline.conf
-   Replace aidl2 with aidl3
+    vi /etc/gbinder.d/anbox-mainline.conf
+    Replace aidl2 with aidl3
  * Reboot
  * From the appliciation launcher, click the Waydroid icon and you should be prompted with an android window.
-   Note, due to limitations of the SailfishOS wayland compositor, waydroid can only work in single-window mode (currently)
+    Note, due to limitations of the SailfishOS wayland compositor, waydroid can only work in single-window mode (currently)
 
 For waydroid specific issues, please see the waydroid developers. For waydroid packaging or runner issues, please raise issues on the sailfishos-open project.
