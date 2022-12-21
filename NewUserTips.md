@@ -36,7 +36,15 @@ systemctl disable dnsmasq
 vi /etc/gbinder.d/anbox-mainline.conf  
 Replace aidl2 with aidl3
 * Reboot
-* From the appliciation launcher, click the Waydroid icon and you should be prompted with an android window.
+* From the application launcher, click the Waydroid icon and you should be prompted with an android window.
 Note, due to limitations of the SailfishOS wayland compositor, waydroid can only work in single-window mode (currently)
 
 For waydroid specific issues, please see the waydroid developers. For waydroid packaging or runner issues, please raise issues on the sailfishos-open project.
+
+## Keyboard Users
+To enabled a landscape homescreen, install Patchmanager from Chum (possibly following a fix in [[KnownIssues]], and install the patch "Default allowed orientations".  You will need to set the Patchmanager options "Allow incompatible patches" and "Convert patches between 32-bit and 64-bit".
+After this, in a terminal enter the following command as defualtuser
+
+    dconf write /desktop/sailfish/silica/default_allowed_orientations 3
+
+and reboot
