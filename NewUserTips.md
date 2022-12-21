@@ -15,12 +15,12 @@ The chum repository is best described as "f-droid for Sailfish" and is a curated
 
 For the best experience it is recommended to do the following:
 
- * Enable untrusted software from the Settings application
- * Use the webbrowser to visit:  
+* Enable untrusted software from the Settings application
+* Use the webbrowser to visit:  
 https://chumrpm.netlify.app/
- * Select the version of Sailfish, and aarch64 as the architecture
- * Download sailfishos-chum-gui and save in the Downloads folder
- * Install the package
+* Select the version of Sailfish, and aarch64 as the architecture
+* Download sailfishos-chum-gui and save in the Downloads folder
+* Install the package
 
 The Chum GUI application can now be opened from the application launcher.  Another useful software store, Storeman can be installed directly from Chum.
 
