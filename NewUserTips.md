@@ -3,9 +3,9 @@
 As a new user to Sailfish, here are some useful tips to get you started with software app stores and repositories.
 
 ## Official Documentation
-Sailfish has a complete suite of useful documentation available at [https://docs.sailfishos.org/Support/Help_Articles/ docs.sailfishos.org]
+Sailfish has a complete suite of useful documentation available at [[https://docs.sailfishos.org/Support/Help_Articles/ docs.sailfishos.org]]
 
-A typical activity for a new user might be to enable Developer mode and SSH access, so read about that [https://docs.sailfishos.org/Support/Help_Articles/Enabling_Developer_Mode/ here]
+A typical activity for a new user might be to enable Developer mode and SSH access, so read about that [[https://docs.sailfishos.org/Support/Help_Articles/Enabling_Developer_Mode/ here]]
 
 ## Chum Software Repository
 
