@@ -14,3 +14,6 @@ Patchmanager doesnt work in current builds, will be fixed soon.  To fix an exist
     usermod -a -G inet defaultuser
 
 then reboot
+
+## Call Routing
+Currently, its not possible to route a call to the speaker or a Bluetooth Headset/Carkit
