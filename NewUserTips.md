@@ -26,7 +26,7 @@ Waydroid on Sailfish is assisted with some custom packaging which automates the 
  * From chum-gui install waydroid-runner and waydroid-gbinder-config-mainline
  * Open a terminal and enter root mode with devel-su
  * Enter the command
- * waydroid init
+   waydroid init
    to download the android filesystems
    Note, I had to do this on mobile data as the wifi download seemed to keep getting stuck
  * Stop and disable dnsmasq.service
