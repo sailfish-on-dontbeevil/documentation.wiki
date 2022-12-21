@@ -4,6 +4,13 @@ As a new user to Sailfish, here are some useful tips to get you started with sof
 
 ## Chum Software Repository
 
+There are 3 main sources of applications for SailfishOS:
+* Jolla Store
+* Chum
+* Openrepos
+
+The jolla store is tightly controlled with certain restrictions by Jolla, and at the other end of the spectrum, openrepos allows any binary package to be uploaded.
+
 The chum repository is best described as "f-droid for Sailfish" and is a curated store of useful applications.  See https://forum.sailfishos.org/t/announcing-sailfishos-chum/7381 for more info.
 
 For the best experience it is recommended to do the following:
