@@ -9,8 +9,8 @@ The chum repository is best described as "f-droid for Sailfish" and is a curated
 For the best experience it is recommended to do the following:
 
  * Enable untrusted software from the Settings application
- * Use the webbrowser to visit:
-   https://chumrpm.netlify.app/
+ * Use the webbrowser to visit:  
+https://chumrpm.netlify.app/
  * Select the version of Sailfish, and aarch64 as the architecture
  * Download sailfishos-chum-gui and save in the Downloads folder
  * Install the package
@@ -23,20 +23,20 @@ Waydroid is an android container that can run on Sailfish using LXC containers. 
 
 Waydroid on Sailfish is assisted with some custom packaging which automates the setup/configuration , adds required services, and wraps the application in a custom launcher to give the best experience.  For information in these see https://github.com/sailfishos-open/waydroid and https://github.com/sailfishos-open/waydroid-runner
 
- * From chum-gui install waydroid-runner and waydroid-gbinder-config-mainline
- * Open a terminal and enter root mode with devel-su
- * Enter the command
-    waydroid init
-    to download the android filesystems
-    Note, I had to do this on mobile data as the wifi download seemed to keep getting stuck
- * Stop and disable dnsmasq.service
-    systemctl stop dnsmasq
-    systemctl disable dnsmasq
- * Edit the gbinder config
-    vi /etc/gbinder.d/anbox-mainline.conf
-    Replace aidl2 with aidl3
- * Reboot
- * From the appliciation launcher, click the Waydroid icon and you should be prompted with an android window.
-    Note, due to limitations of the SailfishOS wayland compositor, waydroid can only work in single-window mode (currently)
+* From chum-gui install waydroid-runner and waydroid-gbinder-config-mainline
+* Open a terminal and enter root mode with devel-su
+* Enter the command  
+waydroid init
+to download the android filesystems
+Note, I had to do this on mobile data as the wifi download seemed to keep getting stuck
+* Stop and disable dnsmas  q.service  
+systemctl stop dnsmasq
+systemctl disable dnsmasq
+* Edit the gbinder config  
+vi /etc/gbinder.d/anbox-mainline.conf
+Replace aidl2 with aidl3
+* Reboot
+* From the appliciation launcher, click the Waydroid icon and you should be prompted with an android window.
+Note, due to limitations of the SailfishOS wayland compositor, waydroid can only work in single-window mode (currently)
 
 For waydroid specific issues, please see the waydroid developers. For waydroid packaging or runner issues, please raise issues on the sailfishos-open project.
