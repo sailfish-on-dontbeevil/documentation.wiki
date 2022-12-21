@@ -8,7 +8,9 @@ SIMs which are locked with a PIN do not currently work.  Remove the PIN from the
 
 ## PatchManager
 Patchmanager doesnt work in current builds, will be fixed soon.  To fix an existing install execute the following:
+
     devel-su
     groupadd -g 3003 inet
     usermod -a -G inet defaultuser
+
 then reboot
