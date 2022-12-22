@@ -65,17 +65,17 @@ and reboot
 Note: This is temporary until it is included in the default build
 
 * Enter the following commands to install git  
-devel-su
+devel-su  
 zypper in git
 * Clone the following repository with the keyboard layouts  
 git clone https://codeberg.org/phalio/ppkb-layouts.git
 * Install the layouts  
-cd ppkb-layouts
+cd ppkb-layouts  
 sh install-xkb.sh
 * Now go back to your regular user account  
 exit
 * Set the layout and variant
-dconf write /desktop/lipstick-jolla-home/layout "'pp'"
+dconf write /desktop/lipstick-jolla-home/layout "'pp'"  
 dconf write /desktop/lipstick-jolla-home/variant "'altgr'"
 * Reboot or restart lipstick  
 systemctl --user restart lipstick
