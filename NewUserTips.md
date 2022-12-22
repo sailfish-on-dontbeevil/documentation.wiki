@@ -60,3 +60,22 @@ After this, in a terminal enter the following command as defualtuser
     dconf write /desktop/sailfish/silica/default_allowed_orientations 3
 
 and reboot
+
+### Installing the keyboard layout for the Pinephone Keyboard
+Note: This is temporary until it is included in the default build
+
+* Enter the following commands to install git  
+devel-su
+zypper in git
+* Clone the following repository with the keyboard layouts  
+git clone https://codeberg.org/phalio/ppkb-layouts.git
+* Install the layouts  
+cd ppkb-layouts
+sh install-xkb.sh
+* Now go back to your regular user account  
+exit
+* Set the layout and variant
+dconf write /desktop/lipstick-jolla-home/layout "'pp'"
+dconf write /desktop/lipstick-jolla-home/variant "'altgr'"
+* Reboot or restart lipstick  
+systemctl --user restart lipstick
