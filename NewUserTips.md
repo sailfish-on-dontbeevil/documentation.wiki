@@ -74,7 +74,7 @@ cd ppkb-layouts
 sh install-xkb.sh
 * Now go back to your regular user account  
 exit
-* Set the layout and variant
+* Set the layout and variant  
 dconf write /desktop/lipstick-jolla-home/layout "'pp'"  
 dconf write /desktop/lipstick-jolla-home/variant "'altgr'"
 * Reboot or restart lipstick  
