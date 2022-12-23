@@ -6,6 +6,19 @@ There is currently no camera app.  Megapixels uses GTK which is not built for Sa
 ## Mobile Network
 SIMs which are locked with a PIN do not currently work.  Remove the PIN from the SIM before using in Sailfish.
 
+Or, if you want to use a locked PIN install 'ofono-tests' and use the unlock-pin command from terminal after ervery reboot.
+
+Installing:
+
+    devel-su zypper ref
+    devel-su zypper in ofono-tests
+
+After every reboot to unlock the sim:
+
+    /usr/lib64/ofono/test/unlock-pin /quectelqmi_0 pin 0000
+
+replace 0000 with your PIN.
+
 ## PatchManager
 Patchmanager doesnt work in current builds, will be fixed soon.  To fix an existing install execute the following:
 
