@@ -15,7 +15,7 @@ Installing:
 
 After every reboot to unlock the sim:
 
-    /usr/lib64/ofono/test/unlock-pin /quectelqmi_0 pin 0000
+    /usr/lib64/ofono/test/enter-pin /quectelqmi_0 pin 0000
 
 replace 0000 with your PIN.
 
