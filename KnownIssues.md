@@ -30,3 +30,12 @@ then reboot
 
 ## Call Routing
 Currently, its not possible to route a call to the speaker or a Bluetooth Headset/Carkit
+
+# Suspend
+When the OS suspends and reusmes, ofono, the modem handler may loose its connection to the modem.  To chance the suspend behaviour use the following commands:
+
+    To prevent full suspend:
+    mcetool -searly
+
+    To enable full suspend:
+    mcetool -senabled
