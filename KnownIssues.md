@@ -40,7 +40,3 @@ When the OS suspends and reusmes, ofono, the modem handler may loose its connect
     To enable full suspend:
     mcetool -senabled
 
-
-# PinePhonePro
-
-The PinePhonePro kernel takes a while to boot.  There is an delay in the boot of 60 seconds which is being investigated.
