@@ -19,7 +19,7 @@ You can pass the -h parameter to list the supported options, but this is not nor
 
 Running the script will first check that all required programs are available, and if not it is up to the user to install them.  The rest of the installation will operate as:
 1. Menu is displayed asking for user to choose the appropriate device
-2. Installation files are downloaded (uboot and rootfs)
+2. Rootfs installation files are downloaded
 3. A list of block devices is displayed and the user is asked to enter the installation device  
 This will typically be /dev/sdX for the EMMC or /dev/mmcblkX for an SD card
 4. The chosen device is wiped, partitions are created and filesystems created
