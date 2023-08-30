@@ -7,6 +7,8 @@ Currently supported installation modes are:
  * Pinephone Pro       : EMMC or Card
 
 **The user is responsible for first installing Towboot to the device.  For the Pinephone, this should be installed to the start of the EMMC, for the PinephonePro, this should be installed to the SPI flash.**
+ * https://tow-boot.org/devices/pine64-pinephoneA64.html
+ * https://tow-boot.org/devices/pine64-pinephonePro.html
 
 If installing onto the Pinephone EMMC, boot the device using JumpDrive (see https://wiki.pine64.org/index.php/PinePhone_Installation_Instructions) for instructions on how to do this.
 
