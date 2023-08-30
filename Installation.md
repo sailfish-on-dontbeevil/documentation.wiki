@@ -3,10 +3,10 @@
 ## Flashing a fresh image
 
 Currently supported installation modes are:
- * Pinephone / Pinetab : EMMC or SD Cards
- * Pinephone Pro       : SD Card
+ * Pinephone / Pinetab : EMMC or SD Card
+ * Pinephone Pro       : EMMC or Card
 
-For the Pinephone and Pinetab, UBoot will be installed on the installation drive.  For the PinephonePro, the user should install Towboot to the device before installing Sailfish.
+**The user is responsible for first installing Towboot to the device.  For the Pinephone, this should be installed to the start of the EMMC, for the PinephonePro, this should be installed to the SPI flash.**
 
 If installing onto the Pinephone EMMC, boot the device using JumpDrive (see https://wiki.pine64.org/index.php/PinePhone_Installation_Instructions) for instructions on how to do this.
 
