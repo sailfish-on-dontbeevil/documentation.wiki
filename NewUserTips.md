@@ -79,3 +79,9 @@ dconf write /desktop/lipstick-jolla-home/layout "'pp'"
 dconf write /desktop/lipstick-jolla-home/variant "'altgr'"
 * Reboot or restart lipstick  
 systemctl --user restart lipstick
+
+## Camera
+To use the camera, you need to install the app "Shutter", and dont use the jolla camera app.  From a terminal  
+devel-su  
+zypper in harbour-shutter
+Ensure that the pixel format is set to MJPEG.  The picel format button is the 3 circles.  You can choose a resolution, and take pictures only, not video (yet).
