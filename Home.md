@@ -17,6 +17,8 @@ For tips and tricks see [[NewUserTips]]
 
 How to flash Biktorgjs open modem firmware [[FlashModem]]
 
+Megi's improved rk2aw on the PinephonePro [[PPPrk2aw]]
+
 Forum Discussion https://forum.sailfishos.org/t/the-pinephone-thread/13845
 
 Telegram Group https://t.me/+E0A4d4tjx703MGFk
