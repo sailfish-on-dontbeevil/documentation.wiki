@@ -15,6 +15,8 @@ For Known Issues see [[KnownIssues]]
 
 For tips and tricks see [[NewUserTips]]
 
+How to flash Biktorgjs open modem firmware [[FlashModem]]
+
 Forum Discussion https://forum.sailfishos.org/t/the-pinephone-thread/13845
 
 Telegram Group https://t.me/+E0A4d4tjx703MGFk
