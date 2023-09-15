@@ -3,7 +3,7 @@
 This is a quick guide on how to install Megi's rk2aw and u-boot to the SPI flash on the Pinephone Pro.
 Start by reading:
 * https://xff.cz/kernels/bootloaders/ppp/README
-* https://xff.cz/kernels/bootloaders/ppp/rk2aw/README 
+* https://xff.cz/kernels/bootloaders/ppp/rk2aw/README  
 to understand what this project does.
 
 The installation process is to download the installer, extract it and run the install script
