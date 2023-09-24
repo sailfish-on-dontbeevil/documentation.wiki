@@ -11,7 +11,7 @@ devel-su
 zypper in android-tools-hadk
 ```
 
-The flashall script uses **sudo** to gain root, but sailfish uses **devel-su**.  You should edit the script and remove all references to sudo, then run the script as root from within a devel-su shell
+The flashall script uses **sudo** to gain root, but sailfish uses **devel-su**.  You can either edit the script and remove all references to sudo and run the script as root (via deval-su), or simply install sudo. 
 ```
 devel-su
 sh ./flashall
