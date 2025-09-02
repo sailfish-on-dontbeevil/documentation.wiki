@@ -28,6 +28,30 @@ This will typically be /dev/sdX for the EMMC or /dev/mmcblkX for an SD card
 
 After installation you should be able to reboot the device and boot into the operating system.  For the first-boot guide see [[FirstBoot]].
 
+### Pinetab 2 Notes
+
+To install to the internal EMMC of the Pinetab2, do the following:
+1.  Follow the instructions above to flash the Pinetab2 image to an SD card and boot the tablet from this.
+2.  After initial setup, ensure the 'chum' repository is up to date
+3.  Set a developer password and open the terminal
+4.  Enter root with 
+    devel-su
+5.  Install the following packages
+    zypper in git sudo wget gnu-bash unzip jq parted
+6.  Clone flash-it
+    git clone https://github.com/sailfish-on-dontbeevil/flash-it
+    cd flash-it
+7.  Run the flash command and select option 6
+    sh flash-it
+8.  Select the device node to install to as
+    /dev/mmcblk1
+9.  Answer the final questions:
+   Install uboot? Y
+   Flashing to SD card: N
+   Clear root password?: N
+10. Shutdown, remove the SD card and boot 
+ 
+
 ## Upgrading over-the-air
 
 Sailfish uses the RPM utility zypper to handle package management, so regular zypper tools can be used to upgrade packages.  Ontop of zypper sits ssu, which adds a layer if indirection to the zypper repositories, and lets you specify a Sailfish release.  Upgrading to a new release involves setting the release number with ssu, and upgrading packages involves zypper.
