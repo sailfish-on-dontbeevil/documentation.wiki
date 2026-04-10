@@ -44,7 +44,7 @@ To install to the internal EMMC of the Pinetab2, do the following:
 7.  Run the flash command and select option 6
     sh flash-it
 8.  Select the device node to install to as
-    /dev/mmcblk1
+    /dev/mmcblk0
 9.  Answer the final questions:
    Install uboot? Y
    Flashing to SD card: N
